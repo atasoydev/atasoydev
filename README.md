@@ -1,4 +1,4 @@
-Hi, I'm a Frontend Developer in Progress!
+Hi, I'm a React Frontend Developer in Progress!
 
 I'm learning Frontend Development and enjoy building modern, responsive, and user-friendly web applications.
 

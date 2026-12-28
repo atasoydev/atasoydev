@@ -1,16 +1,19 @@
-Hi, I'm a React Frontend Developer in Progress!
+Hi, I'm a Frontend Developer in Progress!
 
-I'm learning Frontend Development and enjoy building modern, responsive, and user-friendly web applications.
+I'm learning Frontend Development and enjoy building web and mobile applications.
 
 Currently, I'm focusing on:
 
-Improving my HTML, CSS, and JavaScript skills.
-Learning and building projects with React.js.
-Exploring mobile app development with React Native.
-Improving my coding and problem-solving skills.
+Improving my JavaScript skills.
 
-I enjoy learning new technologies, building projects, and improving my skills step by step.
+Learning and practicing React.js.
 
-I'm always happy to connect, learn, and collaborate with other developers.
+Learning React Native for mobile development.
 
-Thanks for visiting my profile! 
+Building projects and improving my coding skills.
+
+My goal is to work in Frontend Development and React Native Mobile Development, and become more experienced with these technologies.
+
+I enjoy learning new things, trying new technologies, and improving myself through projects.
+
+Thanks for visiting my profile!
